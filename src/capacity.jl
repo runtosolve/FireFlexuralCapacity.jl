@@ -77,16 +77,15 @@ function fire_moment_capacity(inputs::FireCapacityInputs)::FireCapacityResult
     # 8. Prescriptive fire resistance check (Table 4.2 / Table 4.3.1.1)
     t_equiv = inputs.equivalent_thickness_mm > 0.0 ? inputs.equivalent_thickness_mm : inputs.h_mm
     clear_cover = rebar_dist - inputs.bar_diam_mm / 2.0  # distance to nearest rebar surface
-    agg_sym = AGGREGATE_TYPE_SYMBOL[inputs.aggregate_type]
 
     fire_res = ACI216.fire_resistance_rating(
-        agg_sym, inputs.restrained, t_equiv, clear_cover;
+        inputs.aggregate_type, inputs.restrained, t_equiv, clear_cover;
         ratings = [inputs.duration_min],
     )
     rating_result = fire_res.ratings[1]
 
     max_rating = ACI216.maximum_fire_rating(
-        agg_sym, inputs.restrained, t_equiv, clear_cover,
+        inputs.aggregate_type, inputs.restrained, t_equiv, clear_cover,
     )
 
     return FireCapacityResult(

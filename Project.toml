@@ -11,4 +11,4 @@ Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
 julia = "1.9"
 
 [sources]
-ACI216 = {path = "../SMI/ACI216.jl"}
+ACI216 = {url = "https://github.com/runtosolve/ACI216.jl.git"}

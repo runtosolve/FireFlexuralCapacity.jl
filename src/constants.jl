@@ -34,11 +34,3 @@ const CONCRETE_TYPE_MAP = Dict{String,String}(
 # Minimum depth used for ACI216 temperature lookup at deck surface.
 # ACI216 data starts at 5mm; deck steel is essentially at fire-exposed surface.
 const DECK_DEPTH_FROM_FIRE_MM = 5.0
-
-# ACI216 aggregate type string -> Symbol mapping for fire_resistance_rating().
-# Temperature/strength functions use strings; prescriptive table functions use Symbols.
-const AGGREGATE_TYPE_SYMBOL = Dict{String,Symbol}(
-    "carbonate"        => :carbonate,
-    "siliceous"        => :siliceous,
-    "semi_lightweight"  => :semi_lightweight,
-)
