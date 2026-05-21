@@ -1,0 +1,7 @@
+Manifest.toml
+.env
+temp/
+*.pdf
+*.docx
+*.png
+output/

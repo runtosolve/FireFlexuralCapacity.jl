@@ -1,0 +1,14 @@
+name = "FireFlexuralCapacity"
+uuid = "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+version = "0.1.0"
+authors = ["RunToSolve"]
+
+[deps]
+ACI216 = "9b36f528-c610-413a-8a0c-c354fc8dc317"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+
+[compat]
+julia = "1.9"
+
+[sources]
+ACI216 = {path = "../SMI/ACI216.jl"}
